@@ -1,1 +1,0 @@
-Licenciatura en Informática Administrativa
