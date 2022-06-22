@@ -1,7 +1,7 @@
 <!-- Blockquote -->
 <blockquote>
 <p>
-<h3> Aquí encontrarás las sesiones y materiales de clase de tu asignatura. </h3>
+<h2> Aquí encontrarás las sesiones y materiales de clase. </h2>
 </p>
 <p>
 Selecciona la licenciatura y posteriormente identifica la asignatura.
